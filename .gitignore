@@ -1,0 +1,13 @@
+# macOS
+.DS_Store
+
+# Xcode 用户相关文件
+xcuserdata/
+*.xcuserstate
+DerivedData/
+
+# 编译产物
+*.dSYM/
+*.o
+*.out
+a.out
