@@ -1,0 +1,9 @@
+# 编译产物
+Main
+Main.dSYM/
+*.o
+*.out
+*.dSYM/
+
+# macOS
+.DS_Store
